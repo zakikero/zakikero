@@ -15,8 +15,8 @@ const font=await fs.readFile(require.resolve('@fontsource/jetbrains-mono/files/j
 const avatar=await optional('./data/avatar.img');
 const pixels=avatar?await sharp(avatar).rotate().resize(40,40,{fit:'cover',position:'attention'}).flatten({background:'#fff'}).greyscale().raw().toBuffer():null;
 const modes={
- light:{bg:'#FBF3EC',border:'#EAD3CC',text:'#1E0B0C',muted:'#7A5E5A',q:['#F1E2DD','#F7C6BF','#F08A80','#EF635F','#E1141A','#BE1017','#9A0B10']},
- dark:{bg:'#140A0B',border:'#2E1A1C',text:'#FBF3EC',muted:'#A98F8B',q:['#24100F','#500D12','#761015','#9A1218','#E1141A','#F63A41','#FF7B7E']}
+ light:{bg:'#F1F7FE',border:'#C9DCED',text:'#10223B',muted:'#48627D',q:['#DCEAF8','#B8D5F4','#86B7EA','#5597D7','#246FC0','#185AA3','#154781']},
+ dark:{bg:'#0B1220',border:'#20324B',text:'#EAF3FF',muted:'#AABED6',q:['#14253D','#1A3A63','#22558E','#2D6EBB','#458FE5','#6CB4FF','#A4D4FF']}
 };
 const glyphs={Z:['11111','00001','00010','00100','01000','10000','11111'],A:['01110','10001','10001','11111','10001','10001','10001'],K:['10001','10010','10100','11000','10100','10010','10001'],R:['11110','10001','10001','11110','10100','10010','10001'],I:['11111','00100','00100','00100','00100','00100','11111']};
 const esc=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
