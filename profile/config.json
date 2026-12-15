@@ -23,6 +23,10 @@
   ],
   "stack": [
     [
+      "Python",
+      "siPython"
+    ],
+    [
       "Java",
       "siOpenjdk"
     ],
@@ -31,20 +35,8 @@
       "siKotlin"
     ],
     [
-      "Python",
-      "siPython"
-    ],
-    [
-      "C++",
-      "siCplusplus"
-    ],
-    [
       "TypeScript",
       "siTypescript"
-    ],
-    [
-      "Ruby",
-      "siRuby"
     ],
     [
       "Spring Boot",
@@ -55,36 +47,12 @@
       "siNodedotjs"
     ],
     [
-      "GraphQL",
-      "siGraphql"
-    ],
-    [
       "PostgreSQL",
       "siPostgresql"
     ],
     [
-      "Redis",
-      "siRedis"
-    ],
-    [
-      "RabbitMQ",
-      "siRabbitmq"
-    ],
-    [
-      "Kafka",
-      "siApachekafka"
-    ],
-    [
-      "React",
-      "siReact"
-    ],
-    [
       "Docker",
       "siDocker"
-    ],
-    [
-      "Git",
-      "siGit"
     ]
   ],
   "projects": [
@@ -101,10 +69,11 @@
       "MCP · Tooling"
     ],
     [
-      "Pixelated-Chess",
-      "A desktop chess game built with Qt.",
-      "C++",
-      "Qt · Desktop"
+      "PolyHack 2025",
+      "Team hackathon project at Polytechnique Montreal.",
+      "Python",
+      "Hackathon · Team project",
+      "https://github.com/JoyousOne/PolyHack2025"
     ],
     [
       "prepal-cheat-sheet-skill",
@@ -118,11 +87,6 @@
       "Portfolio",
       "https://zakikero.dev/",
       "siInternetcomputer"
-    ],
-    [
-      "GitHub",
-      "https://github.com/zakikero",
-      "siGithub"
     ],
     [
       "LinkedIn",

@@ -24,7 +24,7 @@ const query=`query($login:String!,$cursor:String,$from:DateTime!,$to:DateTime!){
   followers{totalCount}
   contributionsCollection(from:$from,to:$to){
    totalCommitContributions totalPullRequestContributions totalIssueContributions
-   contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel weekday}}}
+
   }
   repositories(first:100,after:$cursor,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){
    totalCount pageInfo{hasNextPage endCursor}
@@ -34,12 +34,11 @@ const query=`query($login:String!,$cursor:String,$from:DateTime!,$to:DateTime!){
 }`;
 const stop = new Date(); stop.setUTCHours(0,0,0,0);
 const start = new Date(stop); start.setUTCDate(start.getUTCDate()-364);
-let cursor=null, stats,calendar,languages={}, stars=0;
+let cursor=null, stats,languages={}, stars=0;
 do {
  const json=await (await req(base+'/graphql',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query,variables:{login:cfg.user,cursor,from:start.toISOString(),to:stop.toISOString()}})})).json();
  if(json.errors||!json.data?.user) throw Error('GitHub GraphQL: '+JSON.stringify(json.errors??'user missing'));
  const {contributionsCollection:c,repositories:r,followers}=json.data.user;
- calendar??=c.contributionCalendar;
  stats??={commits:c.totalCommitContributions,prs:c.totalPullRequestContributions,issues:c.totalIssueContributions,repos:r.totalCount,followers:followers.totalCount};
  for(const repo of r.nodes){
   stars+=repo.stargazerCount;
@@ -48,5 +47,5 @@ do {
  cursor=r.pageInfo.hasNextPage?r.pageInfo.endCursor:null;
  if(cursor) await delay(100);
 }while(cursor);
-await fs.writeFile(new URL('./github.json',dir),JSON.stringify({stats:{...stats,stars},calendar,languages},null,2)+'\n');
-console.log('Fetched the contribution calendar and public, non-fork repo stats.');
+await fs.writeFile(new URL('./github.json',dir),JSON.stringify({stats:{...stats,stars},languages},null,2)+'\n');
+console.log('Fetched public contribution totals and non-fork repo stats.');
