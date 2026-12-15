@@ -1,73 +1,47 @@
-<h1 align="center">Hi, I’m Zakaria 👋</h1>
-
 <p align="center">
-  I’m a software engineering student at Polytechnique Montréal.<br/>
-  I enjoy building backend systems, real-time apps, and software for robotics.<br/>
-  Feel free to explore my projects or say hello!
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/hero-light.svg" /><img src="profile/cards/hero-light.svg" width="100%" alt="Zakaria Kerouani. Software engineering · Backend, real-time &amp; robotics. Montréal, Canada" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://zakikero.dev/"><img src="assets/icons/portfolio.svg" width="20" height="20" alt="" /> Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://zakikero.dev/Zakaria_Kerouani_CV.pdf"><img src="assets/icons/resume.svg" width="20" height="20" alt="" /> Résumé</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/zakaria-kerouani-69a127293/"><img src="assets/icons/linkedin.svg" width="20" height="20" alt="" /> LinkedIn</a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img src="profile/cards/about-light.svg" width="100%" alt="About Zakaria: Build backend systems and software for robotics; Explore real-time AI with PixelPilot; Worked on backend services at Intact; Study software engineering at Polytechnique Montréal" /></picture>
 </p>
 
-## Skills
-
-<p>
-  <strong>Backend &amp; data</strong><br/>
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-388E3C?style=flat-square&amp;logo=springboot&amp;logoColor=white" width="112" height="24" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-287A33?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" width="83" height="24" />
-  <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-B52C87?style=flat-square&amp;logo=graphql&amp;logoColor=white" width="92" height="24" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" width="109" height="24" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-116149?style=flat-square&amp;logo=mongodb&amp;logoColor=white" width="97" height="24" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-B52E31?style=flat-square&amp;logo=redis&amp;logoColor=white" width="68" height="24" />
-  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&amp;logo=apachekafka&amp;logoColor=white" width="71" height="24" />
-  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-B94B00?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" width="97" height="24" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Tools: Java, Kotlin, Python, C++, TypeScript, Ruby, Spring Boot, Node.js, GraphQL, PostgreSQL, Redis, RabbitMQ, Kafka, React, Docker, Git" /></picture>
 </p>
 
-<p>
-  <strong>Languages</strong><br/>
-  <img alt="Java" src="https://img.shields.io/badge/Java-B07219?style=flat-square&amp;logo=openjdk&amp;logoColor=white" width="64" height="24" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" width="71" height="24" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" width="104" height="24" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" width="80" height="24" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" width="64" height="24" />
-  <img alt="Ruby" src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&amp;logo=ruby&amp;logoColor=white" width="66" height="24" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" /><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub activity: commits, pull requests, issues, stars and public repositories" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" /><img src="profile/cards/languages-light.svg" width="49%" alt="Public repository languages by bytes" /></picture>
 </p>
 
-<p>
-  <strong>Frontend</strong><br/>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" width="71" height="24" />
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-B52E31?style=flat-square&amp;logo=angular&amp;logoColor=white" width="85" height="24" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" /><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution calendar with current and longest streak" /></picture>
 </p>
 
-<p>
-  <strong>Cloud &amp; tools</strong><br/>
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" width="42" height="24" />
-  <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-3468D6?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" width="121" height="24" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-C74836?style=flat-square&amp;logo=git&amp;logoColor=white" width="52" height="24" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg" /><img src="profile/cards/projects-light.svg" width="100%" alt="Selected projects" /></picture>
 </p>
 
-<details>
-<summary>Full résumé skill list</summary>
+<p align="center">
+  <a href="https://github.com/zakikero/PixelPilot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" /><img src="profile/cards/project-1-light.svg" width="49%" alt="PixelPilot · Real-time conversational AI for arcade games." /></picture></a>
+  <a href="https://github.com/zakikero/google-task-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" /><img src="profile/cards/project-2-light.svg" width="49%" alt="google-task-mcp · A local MCP server for Google Tasks." /></picture></a>
+</p>
 
-**Languages:** Java · JavaScript · TypeScript · Python · HTML · CSS · SQL · C · C++ · Kotlin · C# · Ruby
+<p align="center">
+  <a href="https://github.com/zakikero/Pixelated-Chess"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" /><img src="profile/cards/project-3-light.svg" width="49%" alt="Pixelated-Chess · A desktop chess game built with Qt." /></picture></a>
+  <a href="https://github.com/zakikero/prepal-cheat-sheet-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" /><img src="profile/cards/project-4-light.svg" width="49%" alt="prepal-cheat-sheet-skill · A Codex skill for building source-grounded study guides." /></picture></a>
+</p>
 
-**Backend & data:** Spring · Spring Boot · Node.js · NestJS · GraphQL · Ruby on Rails · FastAPI · PostgreSQL · MongoDB · Redis · Supabase · Kafka · RabbitMQ
+<p align="center">
+  <a href="https://zakikero.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" /><img src="profile/cards/link-1-light.svg" width="23%" alt="Portfolio" /></picture></a>
+  <a href="https://github.com/zakikero"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" /><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub" /></picture></a>
+  <a href="https://www.linkedin.com/in/zakaria-kerouani-69a127293/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" /><img src="profile/cards/link-3-light.svg" width="23%" alt="LinkedIn" /></picture></a>
+  <a href="https://zakikero.dev/Zakaria_Kerouani_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" /><img src="profile/cards/link-4-light.svg" width="23%" alt="Résumé" /></picture></a>
+</p>
 
-**Frontend & mobile:** React · React Native · Angular · Next.js · Qt · Jetpack Compose
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" /><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date." /></picture>
+</p>
 
-**Cloud & tools:** AWS · Google Cloud · Git · Postman · Datadog · Docker · Kubernetes · ArgoCD · Kiro
-
-**Testing:** JUnit · Mockito
-
-**AI & embedded:** Pipecat · PyTorch · TensorRT · Ollama · Llama · STM32 · PID control · Encoder feedback · UART
-
-</details>
-
-## Experience
-
-- **Ericsson** — Software Developer Intern · 2026
-- **Intact** — Backend Software Developer Intern · 2025
-- **FivesquareDesign** — Full-stack Developer Intern · 2022–2023
+<!-- Generated by profile/render.mjs. Edit profile/config.json. -->

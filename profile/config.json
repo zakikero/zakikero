@@ -1,0 +1,138 @@
+{
+  "user": "zakikero",
+  "name": "Zakaria",
+  "role": "Software engineering · Backend, real-time & robotics",
+  "location": "Montréal, Canada",
+  "about": [
+    [
+      "Now",
+      "Build backend systems and software for robotics"
+    ],
+    [
+      "Projects",
+      "Explore real-time AI with PixelPilot"
+    ],
+    [
+      "Experience",
+      "Worked on backend services at Intact"
+    ],
+    [
+      "Education",
+      "Study software engineering at Polytechnique Montréal"
+    ]
+  ],
+  "stack": [
+    [
+      "Java",
+      "siOpenjdk"
+    ],
+    [
+      "Kotlin",
+      "siKotlin"
+    ],
+    [
+      "Python",
+      "siPython"
+    ],
+    [
+      "C++",
+      "siCplusplus"
+    ],
+    [
+      "TypeScript",
+      "siTypescript"
+    ],
+    [
+      "Ruby",
+      "siRuby"
+    ],
+    [
+      "Spring Boot",
+      "siSpringboot"
+    ],
+    [
+      "Node.js",
+      "siNodedotjs"
+    ],
+    [
+      "GraphQL",
+      "siGraphql"
+    ],
+    [
+      "PostgreSQL",
+      "siPostgresql"
+    ],
+    [
+      "Redis",
+      "siRedis"
+    ],
+    [
+      "RabbitMQ",
+      "siRabbitmq"
+    ],
+    [
+      "Kafka",
+      "siApachekafka"
+    ],
+    [
+      "React",
+      "siReact"
+    ],
+    [
+      "Docker",
+      "siDocker"
+    ],
+    [
+      "Git",
+      "siGit"
+    ]
+  ],
+  "projects": [
+    [
+      "PixelPilot",
+      "Real-time conversational AI for arcade games.",
+      "Python",
+      "AI · Real-time"
+    ],
+    [
+      "google-task-mcp",
+      "A local MCP server for Google Tasks.",
+      "JavaScript",
+      "MCP · Tooling"
+    ],
+    [
+      "Pixelated-Chess",
+      "A desktop chess game built with Qt.",
+      "C++",
+      "Qt · Desktop"
+    ],
+    [
+      "prepal-cheat-sheet-skill",
+      "A Codex skill for building source-grounded study guides.",
+      "Python",
+      "Codex · Education"
+    ]
+  ],
+  "links": [
+    [
+      "Portfolio",
+      "https://zakikero.dev/",
+      "siInternetcomputer"
+    ],
+    [
+      "GitHub",
+      "https://github.com/zakikero",
+      "siGithub"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/zakaria-kerouani-69a127293/",
+      "linkedin"
+    ],
+    [
+      "Résumé",
+      "https://zakikero.dev/Zakaria_Kerouani_CV.pdf",
+      "resume"
+    ]
+  ]
+}
