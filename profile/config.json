@@ -53,6 +53,38 @@
     [
       "Docker",
       "siDocker"
+    ],
+    [
+      "C++",
+      "siCplusplus"
+    ],
+    [
+      "Ruby",
+      "siRuby"
+    ],
+    [
+      "GraphQL",
+      "siGraphql"
+    ],
+    [
+      "Redis",
+      "siRedis"
+    ],
+    [
+      "RabbitMQ",
+      "siRabbitmq"
+    ],
+    [
+      "Kafka",
+      "siApachekafka"
+    ],
+    [
+      "React",
+      "siReact"
+    ],
+    [
+      "Git",
+      "siGit"
     ]
   ],
   "projects": [

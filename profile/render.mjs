@@ -55,10 +55,10 @@ add('about',1280,330,'About Zakaria: '+cfg.about.map(r=>r[1]).join('; '),t=>{
  let o=heading(t,'01  /  ABOUT','git log --graph')+'<path d="M54 113v172" stroke="'+t.q[3]+'" stroke-width="3"/>';
  cfg.about.forEach(([when,msg],i)=>{const y=130+i*51;o+=rect(47,y-15,15,15,t.q[5],3)+txt(78,y,hash(msg),19,t.q[6])+txt(190,y,msg,22,t.text)+txt(1240,y,i===0?'(HEAD → main)  '+when:when,18,t.muted,'text-anchor="end"');});return o;
 });
-const featuredStack=cfg.stack.slice(0,8);
-add('stack',1280,201,'Tools: '+featuredStack.map(r=>r[0]).join(', '),t=>{
+const featuredStack=cfg.stack.slice(0,16);
+add('stack',1280,featuredStack.length>8?280:201,'Tools: '+featuredStack.map(r=>r[0]).join(', '),t=>{
  let o=heading(t,'02  /  STACK','Tools I build with');
- featuredStack.forEach(([name,key],i)=>{const x=108+i*152;o+=logo(key,x-16,103,32,t.q[6])+txt(x,164,name,17,t.text,'text-anchor="middle"');});return o;
+ featuredStack.forEach(([name,key],i)=>{const x=108+(i%8)*152,y=103+Math.floor(i/8)*80;o+=logo(key,x-16,y,32,t.q[6])+txt(x,y+57,name,17,t.text,'text-anchor="middle"');});return o;
 });
 add('stats',630,364,'GitHub activity: commits, pull requests, issues, stars and public repositories',t=>{
  let o=heading(t,'03  /  MEASURE','GitHub activity')+sampleTag(t,630);

@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Tools: Python, Java, Kotlin, TypeScript, Spring Boot, Node.js, PostgreSQL, Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" /><img src="profile/cards/stack-light.svg" width="100%" alt="Tools: Python, Java, Kotlin, TypeScript, Spring Boot, Node.js, PostgreSQL, Docker, C++, Ruby, GraphQL, Redis, RabbitMQ, Kafka, React, Git" /></picture>
 </p>
 
 <p align="center">
