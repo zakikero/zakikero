@@ -12,7 +12,8 @@ const raw=await optional('./data/github.json');
 const live=raw?JSON.parse(raw):null;
 const require=createRequire(here);
 const font=await fs.readFile(require.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2'));
-import heroTiles from './hero-art.mjs';
+const avatar=await optional('./data/avatar.img');
+const pixels=avatar?await sharp(avatar).rotate().resize(40,40,{fit:'cover',position:'attention'}).flatten({background:'#fff'}).greyscale().raw().toBuffer():null;
 const modes={
  light:{bg:'#F1F7FE',border:'#C9DCED',text:'#10223B',muted:'#48627D',q:['#DCEAF8','#B8D5F4','#86B7EA','#5597D7','#246FC0','#185AA3','#154781']},
  dark:{bg:'#0B1220',border:'#20324B',text:'#EAF3FF',muted:'#AABED6',q:['#14253D','#1A3A63','#22558E','#2D6EBB','#458FE5','#6CB4FF','#A4D4FF']}
@@ -33,11 +34,12 @@ const data=live??sample;
 const sampleTag=(t,w)=>live?'':txt(w-36,78,'Sample data',17,t.muted,'text-anchor="end"');
 const label=n=>new Intl.NumberFormat('en').format(n);
 add('hero',1280,420,'Zakaria Kerouani. '+cfg.role+'. '+cfg.location,t=>{
- let o='<g id="apple-tiles">';
+ let o='';
  for(let y=0;y<40;y++)for(let x=0;x<40;x++){
-  o+=rect(40+x*8,51+y*8,6.7,6.7,t.q[Number(heroTiles[y][x])],1.1);
+  const raw=pixels?pixels[y*40+x]:((x>10&&x<29&&y>7&&y<30)?67+Math.abs(x-20)*9:255);
+  const q=Math.max(0,Math.min(6,Math.round((255-raw)*6/225)));
+  o+=q?anim(rect(40+x*8,51+y*8,6.7,6.7,t.q[q],1.1),x+y):rect(40+x*8,51+y*8,6.7,6.7,t.q[0],1.1);
  }
- o+='</g>';
  o+=txt(410,74,'//  GITHUB PROFILE   @'+cfg.user,22,t.muted);
  for(const [i,c] of [...cfg.name.toUpperCase()].entries()){
   const rows=glyphs[c]??glyphs.A;
