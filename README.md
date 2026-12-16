@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img src="profile/cards/about-light.svg" width="100%" alt="About Zakaria: Build backend systems and software for robotics; Explore real-time AI with PixelPilot; Worked on backend services at Intact; Study software engineering at Polytechnique Montréal" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" /><img src="profile/cards/about-light.svg" width="100%" alt="About Zakaria: Build backend systems and software for robotics; Explore real-time AI with PixelPilot; Ericsson · Built a real-time AI assistant prototype; Intact · Built backend APIs and a GraphQL data layer; FivesquareDesign · Built Angular features and improved backend performance; Study software engineering at Polytechnique Montréal" /></picture>
 </p>
 
 <p align="center">
