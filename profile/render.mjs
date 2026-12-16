@@ -51,8 +51,8 @@ add('hero',1280,420,'Zakaria Kerouani. '+cfg.role+'. '+cfg.location,t=>{
  }
  return o+txt(410,295,cfg.role,24,t.text)+txt(410,340,cfg.location,22,t.muted);
 });
-add('about',1280,330,'About Zakaria: '+cfg.about.map(r=>r[1]).join('; '),t=>{
- let o=heading(t,'01  /  ABOUT','git log --graph')+'<path d="M54 113v172" stroke="'+t.q[3]+'" stroke-width="3"/>';
+add('about',1280,Math.max(330,130+51*cfg.about.length),'About Zakaria: '+cfg.about.map(r=>r[1]).join('; '),t=>{
+ let o=heading(t,'01  /  ABOUT','git log --graph')+'<path d="M54 113v'+(9+51*(cfg.about.length-1))+'" stroke="'+t.q[3]+'" stroke-width="3"/>';
  cfg.about.forEach(([when,msg],i)=>{const y=130+i*51;o+=rect(47,y-15,15,15,t.q[5],3)+txt(78,y,hash(msg),19,t.q[6])+txt(190,y,msg,22,t.text)+txt(1240,y,i===0?'(HEAD → main)  '+when:when,18,t.muted,'text-anchor="end"');});return o;
 });
 const featuredStack=cfg.stack.slice(0,16);
